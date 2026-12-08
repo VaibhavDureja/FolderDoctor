@@ -1,0 +1,3 @@
+# Security and privacy
+
+FolderDoctor reads metadata and hashes selected files locally. It does not move, delete or modify files, execute external commands or contact a service. Reports include relative filenames, sizes and proposed paths; review them before sharing. The root path is resolved to an actual directory. Symlinks and detectable junctions inside it are skipped, but this is not a filesystem sandbox. Use trusted folders, avoid directories being concurrently modified, and expect incomplete results when permissions or hash limits prevent scanning. Hash matches are candidates for review, not instructions to delete. Report vulnerabilities privately through GitHub if available.
